@@ -1,0 +1,5 @@
+generated/
+results/
+*.tmp
+*.log
+Thumbs.db
